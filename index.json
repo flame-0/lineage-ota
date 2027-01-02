@@ -74,5 +74,49 @@
                 "sha256": "9b9c133c263efd852bff4618e13f8cc0567f653cb46fc627b2743487b24cf107"
             }
         ]
+    },
+    {
+        "device": "stallion",
+        "date": "20270102",
+        "version": "24.0",
+        "type": "amogus",
+        "files": [
+            {
+                "filename": "lineage-24.0-20270102-amogus-stallion-signed.zip",
+                "url": "https://downloads.sourceforge.net/project/lineage-ota/stallion/20270102/lineage-24.0-20270102-amogus-stallion-signed.zip",
+                "size": 2182025521,
+                "sha256": "3264a47b6e2c1c616ea382c5a134ef6da13254b464e1ae22449fdef50bf08d5c"
+            },
+            {
+                "filename": "boot.img",
+                "url": "https://downloads.sourceforge.net/project/lineage-ota/stallion/20270102/boot.img",
+                "size": 67108864,
+                "sha256": "16660a8ab2ac7e19cf681cb989ce7633b502a961d66cac51ae6cb15da6a91894"
+            },
+            {
+                "filename": "dtbo.img",
+                "url": "https://downloads.sourceforge.net/project/lineage-ota/stallion/20270102/dtbo.img",
+                "size": 16777216,
+                "sha256": "8f466e6a5ae0d1600f1ddc1acd256f8760afdf8b5e9a74581f18b74b0074ce49"
+            },
+            {
+                "filename": "init_boot.img",
+                "url": "https://downloads.sourceforge.net/project/lineage-ota/stallion/20270102/init_boot.img",
+                "size": 8388608,
+                "sha256": "1a64c5e14af98bb27a0c6c1f3709f7d566362dfd568fb6e1193654a794d13a72"
+            },
+            {
+                "filename": "vendor_boot.img",
+                "url": "https://downloads.sourceforge.net/project/lineage-ota/stallion/20270102/vendor_boot.img",
+                "size": 67108864,
+                "sha256": "ea11bbfcb6a1538da33f260217324ccf6db21900984ebefa29c91218b0b6ce08"
+            },
+            {
+                "filename": "vendor_kernel_boot.img",
+                "url": "https://downloads.sourceforge.net/project/lineage-ota/stallion/20270102/vendor_kernel_boot.img",
+                "size": 67108864,
+                "sha256": "7ebdfa5fff38c4da080672c0948cc7559507c0226bdeb266d0645067bc146a09"
+            }
+        ]
     }
 ]

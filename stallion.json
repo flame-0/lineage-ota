@@ -1,0 +1,17 @@
+[
+    {
+        "datetime": 1798866898,
+        "files": [
+            {
+                "filename": "lineage-24.0-20270102-amogus-stallion-signed.zip",
+                "sha256": "3264a47b6e2c1c616ea382c5a134ef6da13254b464e1ae22449fdef50bf08d5c",
+                "size": 2182025521,
+                "url": "https://downloads.sourceforge.net/project/lineage-ota/stallion/20270102/lineage-24.0-20270102-amogus-stallion-signed.zip",
+                "os_patch_level": "2026-12-01",
+                "os_sdk_level": 37
+            }
+        ],
+        "type": "amogus",
+        "version": "24.0"
+    }
+]
